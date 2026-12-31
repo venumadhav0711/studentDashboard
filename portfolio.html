@@ -1,0 +1,395 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Venu Madhav | Personal Profile</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #101b2d, #263c55);
+            color: #ffffff;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        /* HEADER */
+
+        header {
+            padding: 22px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #111e30;
+            border-bottom: 1px solid #34465c;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 4px;
+        }
+
+        .header-note {
+            font-size: 11px;
+            letter-spacing: 2px;
+            color: #aabbd0;
+        }
+
+        /* MAIN CONTAINER */
+
+        .container {
+            width: 80%;
+            max-width: 920px;
+            margin: 65px auto;
+        }
+
+        /* INTRODUCTION */
+
+        .intro {
+            padding: 25px 0 45px;
+        }
+
+        .intro small {
+            color: #a9c5df;
+            font-size: 12px;
+            letter-spacing: 4px;
+        }
+
+        .intro h1 {
+            font-family: Georgia, serif;
+            font-size: 58px;
+            font-weight: normal;
+            margin: 12px 0 5px;
+        }
+
+        .intro h3 {
+            font-size: 16px;
+            font-weight: normal;
+            color: #bdc9d8;
+        }
+
+        .accent-line {
+            width: 50px;
+            height: 3px;
+            background: #a9c5df;
+            margin-top: 22px;
+            border-radius: 5px;
+        }
+
+        /* COMMON SECTION STYLING */
+
+        section {
+            padding: 32px 36px;
+            margin-bottom: 24px;
+            border-radius: 10px;
+            box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+            transition: transform 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-3px);
+        }
+
+        .section-heading {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 22px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(0,0,0,0.10);
+        }
+
+        .section-number {
+            font-family: Georgia, serif;
+            font-size: 20px;
+            color: #718096;
+        }
+
+        section h2 {
+            font-family: Georgia, serif;
+            font-size: 22px;
+            font-weight: normal;
+            color: #263445;
+        }
+
+        /* SECTION 1 - PERSONAL INFORMATION */
+
+        .personal {
+            background: #f5f1e8;
+            color: #39404a;
+        }
+
+        .details p {
+            display: flex;
+            padding: 10px 0;
+            font-size: 14px;
+            color: #62676e;
+            border-bottom: 1px solid #e5e0d6;
+        }
+
+        .details p:last-child {
+            border-bottom: none;
+        }
+
+        .details strong {
+            width: 125px;
+            flex-shrink: 0;
+            color: #293442;
+        }
+
+        /* SECTION 2 - SKILLS */
+
+        .skills-section {
+            background: #eaf1f8;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skills span {
+            padding: 9px 21px;
+            background: #d9e6f2;
+            color: #344c65;
+            border: 1px solid #cbdbea;
+            border-radius: 5px;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            cursor: default;
+        }
+
+        .skills span:hover {
+            background: #344c65;
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        /* SECTION 3 - ACADEMIC INFORMATION */
+
+        .academic-section {
+            background: #edf2e9;
+        }
+
+        .academic p {
+            padding: 12px 16px;
+            margin-bottom: 12px;
+            background: #e1eadb;
+            border-left: 3px solid #8b9c7c;
+            border-radius: 4px;
+            color: #586250;
+            font-size: 14px;
+            transition: background 0.3s ease;
+        }
+
+        .academic p:hover {
+            background: #d8e4d1;
+        }
+
+        .academic p:last-child {
+            margin-bottom: 0;
+        }
+
+        .academic strong {
+            color: #303d2e;
+            margin-right: 8px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            padding: 25px;
+            background: #111e30;
+            border-top: 1px solid #34465c;
+            color: #aabbd0;
+            text-align: center;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 600px) {
+
+            header {
+                padding: 20px 6%;
+            }
+
+            .logo {
+                font-size: 17px;
+            }
+
+            .header-note {
+                font-size: 9px;
+            }
+
+            .container {
+                width: 90%;
+                margin: 40px auto;
+            }
+
+            .intro h1 {
+                font-size: 42px;
+            }
+
+            section {
+                padding: 24px 20px;
+            }
+
+            section h2 {
+                font-size: 19px;
+            }
+
+            .details p {
+                flex-direction: column;
+            }
+
+            .details strong {
+                width: auto;
+                margin-bottom: 3px;
+            }
+
+            .skills {
+                gap: 9px;
+            }
+
+            .skills span {
+                padding: 8px 15px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <div class="logo">VM.</div>
+        <div class="header-note">PERSONAL PORTFOLIO / 2026</div>
+    </header>
+
+    <div class="container">
+
+        <!-- INTRODUCTION -->
+
+        <div class="intro">
+
+            <small>PERSONAL PROFILE</small>
+
+            <h1>Venu Madhav.</h1>
+
+            <h3>Computer Science Engineering Student</h3>
+
+            <div class="accent-line"></div>
+
+        </div>
+
+        <!-- SECTION 1: PERSONAL INFORMATION -->
+
+        <section class="personal">
+
+            <div class="section-heading">
+                <span class="section-number">01</span>
+                <h2>Personal Information</h2>
+            </div>
+
+            <div class="details">
+
+                <p>
+                    <strong>Name</strong>
+                    Venu Madhav
+                </p>
+
+                <p>
+                    <strong>Email</strong>
+                    venumadhav.moru@gmail.com
+                </p>
+
+                <p>
+                    <strong>Location</strong>
+                    India
+                </p>
+
+                <p>
+                    <strong>Hobbies</strong>
+                    F1, Music and Movies
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- SECTION 2: SKILLS -->
+
+        <section class="skills-section">
+
+            <div class="section-heading">
+                <span class="section-number">02</span>
+                <h2>Skills & Technologies</h2>
+            </div>
+
+            <div class="skills">
+
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Java</span>
+
+            </div>
+
+        </section>
+
+        <!-- SECTION 3: ACADEMIC INFORMATION -->
+
+        <section class="academic-section">
+
+            <div class="section-heading">
+                <span class="section-number">03</span>
+                <h2>Academic Information</h2>
+            </div>
+
+            <div class="academic">
+
+                <p>
+                    <strong>School:</strong>
+                    Sri Gayatri E-Techno School
+                </p>
+
+                <p>
+                    <strong>Junior College:</strong>
+                    Kshetra Junior College
+                </p>
+
+                <p>
+                    <strong>University:</strong>
+                    KL University
+                </p>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+        © 2026 VENU MADHAV | KEEP IT SIMPLE.
+    </footer>
+
+</body>
+</html>
